@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{.Title}} - Wiki</title>
+    <style>
+        body { font-family: sans-serif; max-width: 800px; margin: 40px auto; padding: 0 20px; }
+        h1 { border-bottom: 1px solid #ccc; }
+        a { color: #0066cc; }
+        .edit { float: right; }
+        .content { line-height: 1.6; }
+    </style>
+</head>
+<body>
+    <h1>{{.Title}} <a class="edit" href="/edit/{{.Title}}">Edit</a></h1>
+    <div class="content">{{.HTML}}</div>
+    <p><a href="/">Home</a></p>
+</body>
+</html>
